@@ -1,0 +1,11 @@
+{
+  "title": "Strongly regular graphs and nonabelian partial difference sets with parameters (768,312,136,120)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Paper, code and graphs: strongly regular graphs with parameters (768,312,136,120), listed as open in Brouwer's table, including Cayley graphs on SmallGroup(768,1085323) and nonabelian partial difference sets; 1000 random members fall into 999 isomorphism classes.",
+  "creators": [
+    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA", "orcid": "0000-0002-8901-5369"}
+  ],
+  "keywords": ["strongly regular graph", "partial difference set", "Cayley graph", "nonabelian group", "graph6"],
+  "license": "cc-by-4.0"
+}
